@@ -1,7 +1,7 @@
-pkgbase = qrtr
+pkgbase = qrtr-git
 	pkgdesc = Userspace reference for net/qrtr in the Linux kernel
-	pkgver = 1.2
-	pkgrel = 2
+	pkgver = 1.2.r6.ga38e9af
+	pkgrel = 1
 	url = https://github.com/linux-msm/qrtr
 	arch = aarch64
 	arch = armv7h
@@ -13,4 +13,4 @@ pkgbase = qrtr
 	source = git+https://gitea.classfun.cn:4443/mirrors/qrtr.git
 	md5sums = SKIP
 
-pkgname = qrtr
+pkgname = qrtr-git
